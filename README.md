@@ -2,6 +2,11 @@
 
 An end-to-end **Antigravity Agent Skill** for producing viral, language-agnostic **16-bit SNES/GBA pixel-art everyday science & medical explainer Reels** (1080×1920, 30fps, 25–33s) inspired by `@8bit_sciences`.
 
+## Demo Reference Video (`How Mosquito Bites Work`)
+
+> **Full 1080×1920 30fps Demo with 5-Channel 8-bit Chiptune BGM & SFX:**
+> [Watch / Download `docs/demo_mosquito_bite.mp4` (5.5 MB)](docs/demo_mosquito_bite.mp4)
+
 ![6-Act Output Preview](docs/preview_contact_sheet.png)
 
 ## Why This Pipeline Works
