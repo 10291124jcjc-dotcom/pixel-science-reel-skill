@@ -4,8 +4,12 @@ An end-to-end **Antigravity Agent Skill** for producing viral, language-agnostic
 
 ## Demo Reference Video (`How Mosquito Bites Work`)
 
-> **Full 1080×1920 30fps Demo with 5-Channel 8-bit Chiptune BGM & SFX:**
-> [Watch / Download `docs/demo_mosquito_bite.mp4` (5.5 MB)](docs/demo_mosquito_bite.mp4)
+<p align="center">
+  <img src="docs/demo_mosquito_bite.gif" alt="How Mosquito Bites Work - 16-bit Pixel Science Reel Demo" width="320" />
+</p>
+
+> **Full 1080×1920 30fps MP4 with 5-Channel 8-bit Chiptune BGM & SFX:**
+> [Download / Watch `docs/demo_mosquito_bite.mp4` (5.5 MB)](https://github.com/10291124jcjc-dotcom/pixel-science-reel-skill/raw/main/docs/demo_mosquito_bite.mp4)
 
 ![6-Act Output Preview](docs/preview_contact_sheet.png)
 
